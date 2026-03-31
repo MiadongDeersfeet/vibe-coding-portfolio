@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="#home">LIGHT AND SALT</a>
+        <nav>
+          <a href="#" id="socialLink">SNS</a>
+          <a href="#" id="lessonInquiryLink">레슨문의</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-text">
+            <p class="eyebrow">DRUMMER · AI-ASSISTED DEVELOPER</p>
+            <h1>바이브코딩 하는 드러머<br>
+              <span>Noor</span>입니다.</h1>
+            <p class="hero-description">
+              음악과 AI를 활용한 개발을 사랑하는 북쟁이이자 코드쟁이입니다.<br>
+              드러머로서 음악에 감정을 녹여내기 위해 연주하고,<br>
+              개발자로서 플랫폼을 통해 온기와 동기와 용기를 전달하는 것을 지향합니다.
+            </p>
+            <a class="cta" href="#albums">참여 앨범 보기</a>
+          </div>
+          <div class="hero-photo-card">
+            <img
+              src="https://kh-3927.s3.ap-southeast-2.amazonaws.com/1451100561297.jpeg"
+              alt="프로필 사진"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container about-grid">
+          <article class="panel">
+            <h2>자기소개</h2>
+            <p>
+              교회실용음악과에서 드럼을 전공하여 CCM 장르를 중심으로 연주하고 있습니다.
+              예배 반주뿐 아니라 음반 녹음에서도 짠맛을 내며 빛을 발하고 있습니다.
+              안정감과 작곡가의 기대를 뛰어넘는 소리를 내는 것을 중요하게 생각합니다.
+            </p>
+            <br>
+            <h2>경력</h2>
+            <p>- OOO교회 주일예배/화요예배 드러머</p>
+            <p>- OO제일장로교회 중고등부 드러머</p>
+            <p>- OO실용음악학원 드럼 강사</p>
+            <p>- 개인레슨 제자 및 반주자 배출 다수</p>
+            <p>- 김현수, 김민엽, 김미선 등 CCM 아티스트 드럼 녹음 다수</p>
+          </article>
+          <article id="education" class="panel">
+            <h2>학력</h2>
+            <ul class="education-list">
+              <li>
+                <h3>OO대학교 교회실용음악과 드럼전공</h3>
+                <p>학사 · 2016 - 2021</p>
+              </li>
+              <li>
+                <h3>OO고등학교 관악부 타악기</h3>
+                <p>졸업 · 2012 - 2015</p>
+              </li>
+              <li>
+                <h3>OO중학교 관악부 타악기 및 악장</h3>
+                <p>졸업 · 2009 - 2011</p>
+              </li>
+              <li>
+                <h3>교육 및 수료</h3>
+                <p>한광재, 한주헌, 곽준용 사사</p>
+                <p>필로스 청소년 오케스트라 타악기 단원</p>
+                <p>유니크 청소년 오케스트라 타악기 단원</p>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="albums" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>참여 앨범</h2>
+            <p>카드를 클릭하면 해당 유튜브 링크로 이동합니다.</p>
+          </div>
+
+          <div class="slider-wrap">
+            <button class="slider-btn prev" type="button" aria-label="이전 앨범">
+              ‹
+            </button>
+
+            <div class="slider" id="albumSlider"></div>
+
+            <button class="slider-btn next" type="button" aria-label="다음 앨범">
+              ›
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal-backdrop" id="lessonModal" aria-hidden="true">
+      <section class="lesson-modal" role="dialog" aria-modal="true" aria-labelledby="lessonModalTitle">
+        <div class="modal-head">
+          <h2 id="lessonModalTitle">레슨 문의</h2>
+          <button type="button" class="modal-close" id="lessonModalClose" aria-label="닫기">×</button>
+        </div>
+        <form id="lessonForm" class="lesson-form">
+          <label>
+            이름
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            이메일
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            문의 내용
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button type="submit" class="modal-submit">이메일 작성하기</button>
+        </form>
+      </section>
+    </div>
+
+    <div class="modal-backdrop" id="socialModal" aria-hidden="true">
+      <section class="lesson-modal" role="dialog" aria-modal="true" aria-labelledby="socialModalTitle">
+        <div class="modal-head">
+          <h2 id="socialModalTitle">SNS</h2>
+          <button type="button" class="modal-close" id="socialModalClose" aria-label="닫기">×</button>
+        </div>
+        <div class="social-links">
+          <a href="https://www.instagram.com/gal_gadot" id="instagramLink" target="_blank" rel="noopener noreferrer" aria-label="인스타그램">
+            <svg class="social-icon instagram" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="currentColor" d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4c0 3.2-2.6 5.8-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8C2 4.6 4.6 2 7.8 2Zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6Zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/>
+            </svg>
+            <span>Instagram</span>
+          </a>
+          <a href="https://www.youtube.com/@%EC%BD%94%EB%94%A9%EC%95%8C%EB%A0%A4%EC%A3%BC%EB%8A%94%EB%88%84%EB%82%98" id="youtubeLink" target="_blank" rel="noopener noreferrer" aria-label="유튜브">
+            <svg class="social-icon youtube" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="currentColor" d="M23 12s0-3.3-.42-4.9a3.08 3.08 0 0 0-2.16-2.18C18.8 4.5 12 4.5 12 4.5s-6.8 0-8.42.42A3.08 3.08 0 0 0 1.42 7.1C1 8.7 1 12 1 12s0 3.3.42 4.9a3.08 3.08 0 0 0 2.16 2.18C5.2 19.5 12 19.5 12 19.5s6.8 0 8.42-.42a3.08 3.08 0 0 0 2.16-2.18C23 15.3 23 12 23 12ZM10 15.5v-7l6 3.5-6 3.5Z"/>
+            </svg>
+            <span>YouTube</span>
+          </a>
+          <a href="https://x.com/elonmusk" id="xLink" target="_blank" rel="noopener noreferrer" aria-label="X (구 트위터)">
+            <svg class="social-icon x" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="currentColor" d="M18.9 2H22l-6.78 7.75L23.2 22h-6.26l-4.9-6.4L6.5 22H3.4l7.25-8.3L1 2h6.42l4.43 5.85L18.9 2Zm-1.1 18h1.73L6.48 3.9H4.63L17.8 20Z"/>
+            </svg>
+            <span>X.com</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <footer id="contact" class="site-footer">
+      <div class="container footer-wrap">
+        <p>© 2026 KimYunGi. All Rights Reserved.</p>
+        <a href="mailto:your-email@example.com">ani.ana.yungi@gmail.com</a>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
